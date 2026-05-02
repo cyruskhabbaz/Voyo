@@ -1,0 +1,11 @@
+python-osc>=1.8.3
+numpy>=1.24
+sounddevice>=0.4.6
+librosa>=0.10.1
+basic-pitch>=0.4.0
+onnxruntime>=1.17
+pretty_midi>=0.2.10
+mir_eval>=0.7
+anthropic>=0.40
+google-genai>=0.8
+python-dotenv>=1.0

@@ -1,0 +1,30 @@
+(2026-04-30 22:01:36,302) [INFO] Started AbletonOSC on address ('0.0.0.0', 11000)
+(2026-04-30 22:36:29,989) [INFO] Getting property for song: tempo = 120.0
+(2026-04-30 22:44:11,215) [INFO] Calling method for clip_slot: create_clip (params (16.0,))
+(2026-04-30 22:44:11,216) [ERROR] AbletonOSC: Error handling OSC message: MIDI clips can only be created on MIDI tracks
+(2026-04-30 22:44:11,220) [WARNING] AbletonOSC: Traceback (most recent call last):
+  File "/Users/cyruskhabbaz/Music/Ableton/User Library/Remote Scripts/AbletonOSC/abletonosc/osc_server.py", line 166, in process
+    self.parse_bundle(data, remote_addr)
+  File "/Users/cyruskhabbaz/Music/Ableton/User Library/Remote Scripts/AbletonOSC/abletonosc/osc_server.py", line 144, in parse_bundle
+    self.process_message(message, remote_addr)
+  File "/Users/cyruskhabbaz/Music/Ableton/User Library/Remote Scripts/AbletonOSC/abletonosc/osc_server.py", line 90, in process_message
+    rv = callback(message.params)
+  File "/Users/cyruskhabbaz/Music/Ableton/User Library/Remote Scripts/AbletonOSC/abletonosc/clip_slot.py", line 19, in clip_slot_callback
+    rv = func(clip_slot, *args, tuple(params[2:]))
+  File "/Users/cyruskhabbaz/Music/Ableton/User Library/Remote Scripts/AbletonOSC/abletonosc/handler.py", line 29, in _call_method
+    getattr(target, method)(*params)
+RuntimeError: MIDI clips can only be created on MIDI tracks
+
+(2026-04-30 22:44:33,213) [INFO] Calling method for clip_slot: create_clip (params (16.0,))
+(2026-04-30 22:47:18,386) [INFO] Getting property for clip_slot: has_clip = True
+(2026-04-30 22:49:58,685) [INFO] Getting property for song: tempo = 120.0
+(2026-04-30 22:49:58,784) [INFO] Setting property for song: metronome (new value 1)
+(2026-04-30 22:50:09,085) [INFO] Setting property for song: metronome (new value 0)
+(2026-04-30 22:50:21,489) [INFO] Calling method for clip_slot: create_clip (params (16.0,))
+(2026-04-30 22:53:35,114) [INFO] Disconnecting...
+(2026-04-30 22:53:40,558) [INFO] Started AbletonOSC on address ('0.0.0.0', 11000)
+(2026-05-01 03:03:29,074) [INFO] Disconnecting...
+(2026-05-01 03:03:32,919) [INFO] Started AbletonOSC on address ('0.0.0.0', 11000)
+(2026-05-01 03:06:20,363) [INFO] Getting property for track: name = 1-MIDI
+(2026-05-01 03:28:05,851) [INFO] Disconnecting...
+(2026-05-01 03:28:09,930) [INFO] Started AbletonOSC on address ('0.0.0.0', 11000)
